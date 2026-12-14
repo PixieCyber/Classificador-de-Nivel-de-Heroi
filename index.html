@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="HERO QUEST: descubra seu nível de herói de acordo com sua experiência XP.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>HERO QUEST | Classificador de Heróis</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>HERO QUEST</h1>
+
+        <p>
+            Desperte seu potencial, descubra seu nível
+            e avance na jornada.
+        </p>
+    </header>
+
+    <main>
+
+        <!-- Seção de identificação -->
+        <section id="hero-registration">
+
+            <h2>Identificação do Herói</h2>
+
+            <form id="hero-form">
+
+                <div class="form-group">
+                    <label for="hero-name">Nome do Herói</label>
+
+                    <input
+                        type="text"
+                        id="hero-name"
+                        name="hero-name"
+                        placeholder="Digite o nome do seu herói"
+                        minlength="1"
+                        maxlength="30"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="hero-xp">Experiência (XP)</label>
+
+                    <input
+                        type="number"
+                        id="hero-xp"
+                        name="hero-xp"
+                        placeholder="Digite seu XP"
+                        min="0"
+                        step="1"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="classify-button">
+                    Classificar Herói
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Seção de resultado -->
+        <section id="hero-result" aria-live="polite">
+
+            <h2>Resultado da Classificação</h2>
+
+            <h3 id="hero-name-result">
+                Nome do Herói
+            </h3>
+
+            <img
+                src="assets/characters/ferro.png"
+                alt="Personagem representando o nível do herói"
+                id="hero-image"
+            >
+
+            <h3 id="hero-level">
+                Aguardando classificação...
+            </h3>
+
+            <p id="hero-xp-result">
+                Experiência: aguardando...
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>HERO QUEST &copy; 2026 - Sua jornada começa aqui.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

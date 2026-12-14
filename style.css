@@ -1,0 +1,271 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+:root {
+    --background: #0b0b1a;
+    --background-secondary: #15152b;
+    --panel: #1c1b38;
+    --panel-light: #272448;
+
+    --gold: #f5c451;
+    --gold-light: #ffe49a;
+
+    --purple: #9565ff;
+    --purple-dark: #633bc0;
+
+    --text: #f4f0ff;
+    --text-secondary: #aaa5c5;
+
+    --border: #39345e;
+    --success: #65e6a5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Rajdhani', sans-serif;
+    background:
+        radial-gradient(ellipse at top, #242044 0%, transparent 55%),
+        var(--background);
+
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+
+header {
+    text-align: center;
+    margin-bottom: 45px;
+    max-width: 700px;
+}
+
+header h1 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: clamp(1.5rem, 5vw, 2.7rem);
+    color: var(--gold);
+    text-shadow:
+        3px 3px 0 #8c5c19,
+        0 0 20px rgba(245, 196, 81, 0.35);
+
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+header p {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    letter-spacing: 1px;
+}
+
+
+main {
+    width: 100%;
+    max-width: 850px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+section {
+    background: linear-gradient(
+        145deg,
+        var(--panel-light),
+        var(--panel)
+    );
+
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    padding: 30px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+section h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.85rem;
+    line-height: 1.8;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px 15px;
+
+    background: var(--background);
+    border: 2px solid var(--border);
+    border-radius: 8px;
+
+    color: var(--text);
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.05rem;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input::placeholder {
+    color: #77728f;
+}
+
+.form-group input:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 12px rgba(149, 101, 255, 0.25);
+}
+
+
+button {
+    width: 100%;
+    padding: 16px;
+
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+
+    background: linear-gradient(
+        135deg,
+        #f5c451,
+        #d99a2b
+    );
+
+    color: #24172c;
+
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.65rem;
+    line-height: 1.8;
+
+    cursor: pointer;
+    transition: 0.3s;
+
+    box-shadow: 0 5px 0 #94651f;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 8px 0 #94651f,
+        0 0 20px rgba(245, 196, 81, 0.3);
+}
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #94651f;
+}
+
+
+#hero-result {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hero-name-result {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+#hero-image {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+
+    image-rendering: pixelated;
+
+    margin: 10px 0 20px;
+
+    filter: drop-shadow(0 0 15px rgba(149, 101, 255, 0.35));
+
+    transition: transform 0.3s;
+}
+
+#hero-image:hover {
+    transform: scale(1.08);
+}
+
+#hero-level {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 0.8rem;
+    line-height: 1.8;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+#hero-xp-result {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--success);
+    letter-spacing: 1px;
+}
+
+
+footer {
+    margin-top: 45px;
+    text-align: center;
+}
+
+footer p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 30px 15px;
+    }
+
+    header {
+        margin-bottom: 30px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+    }
+
+    section {
+        padding: 25px 20px;
+    }
+
+    section h2 {
+        font-size: 0.7rem;
+    }
+
+    #hero-image {
+        width: 160px;
+        height: 160px;
+    }
+
+    #hero-level {
+        font-size: 0.7rem;
+    }
+}
